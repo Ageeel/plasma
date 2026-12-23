@@ -418,7 +418,7 @@
       );
 
       // ضع رقم واتساب الشركة بصيغة دولية بدون + أو مسافات
-      const whatsappNumber = '249000000000';
+      const whatsappNumber = '22238596804';
       window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank', 'noopener');
       statusEl.textContent = t.waSent;
       form.reset();
